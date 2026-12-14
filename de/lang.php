@@ -731,7 +731,9 @@ $aLang = [
     'LANGUAGE_DEFAULT' => 'Standardsprache',
     'LANGUAGE_LANGUAGEID' => 'Sprach-ID',
     'LANGUAGE_BASEURL' => 'Basis URL',
+    // @deprecated
     'LANGUAGE_BASESSLURL' => 'Basis SSL URL',
+    // END deprecated
     'LANGUAGE_FRONTEND_NOTRANSLATIONS_WARNING' => 'Warnung: Es wurden keine Sprachdateien zum Theme oder im Verzeichnis /out für die ausgewählte Sprache gefunden!',
     'LANGUAGE_BACKEND_NOTRANSLATIONS_WARNING' => 'Warnung: Es wurden keine Sprachdateien im Verzeichnis /admin für die ausgewählte Sprache gefunden!',
     'LANGUAGE_NOTRANSLATIONS_WARNING' => 'Warnung: Es wurden keine Sprachdateien für die ausgewählte Sprache gefunden!',
@@ -976,7 +978,9 @@ $aLang = [
     'SHOP_CACHE_ENABLE_CACHE' => 'Möchten Sie wirklich aktivieren?',
     // END deprecated
     'SHOP_MALL_SHOPURL' => 'URL des Shops',
+    // @deprecated
     'SHOP_MALL_SHOPSSLSHOPURL' => 'SSL-URL des Shops',
+    // END deprecated
     'SHOP_MALL_NATIVEIMAGES' => 'Datenverzeichnis /out aus aktivem Shop laden',
     'SHOP_MALL_NOSTARTSITE' => 'Hauptshop anzeigen',
     'SHOP_MALL_STARTSITE' => 'Shop-Auswahlseite',
@@ -1089,7 +1093,9 @@ $aLang = [
     'SHOP_CONFIG_SETORDELETECURRENCY' => 'Hier können Sie Währungen hinzufügen oder löschen.',
     'SHOP_CONFIG_SETORDELETELANGUAGE' => 'Hier können Sie Sprachen löschen oder hinzufügen. Bitte achten Sie bei neuen Sprachen darauf, dass die entsprechenden Datenbankfelder auch bestehen.<br /><b>ACHTUNG:</b> Vermeiden Sie das Löschen ALLER Sprachen!',
     'SHOP_CONFIG_SETORDELETELANGUAGEURL' => 'Unterschiedliche Basis-URLs pro Sprache, falls gewünscht. Geben Sie eine URL pro Zeile ein. Die URL in der ersten Zeile wird für die erste Sprache verwendet, die URL in der zweiten Zeile für die zweite Sprache usw. Beispiel:<br />http://www.meinshop.de/<br />http://www.myshop.com/',
+    // @deprecated
     'SHOP_CONFIG_SETORDELETELANGUAGESSLURL' => 'Unterschiedliche Basis-SSL-URLs pro Sprache, falls gewünscht. Geben Sie eine URL pro Zeile ein. Die URL in der ersten Zeile wird für die erste Sprache verwendet, die URL in der zweiten Zeile für die zweite Sprache usw. Beispiel:<br />https://www.meinsslshop.de/<br />https://www.mysslshop.com/',
+    // END deprecated
     'SHOP_CONFIG_SHIPPINGCOUNTRYVAT' => 'Die Lieferadresse anstatt der Rechnungsadresse für die Mehrwertsteuerberechnung verwenden',
     'SHOP_CONFIG_STOCKWARNINGLIMIT' => 'Lagerbestand, ab dem den Benutzern angezeigt wird, dass nur noch wenige Artikel auf Lager sind',
     'SHOP_CONFIG_STOCKOFFDEFAULTMESSAGE' => 'Die "Nicht-auf-Lager"-Standardmeldung nutzen',

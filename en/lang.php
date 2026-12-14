@@ -730,7 +730,9 @@ $aLang = [
     'LANGUAGE_DEFAULT' => 'Is default',
     'LANGUAGE_LANGUAGEID' => 'Language ID',
     'LANGUAGE_BASEURL' => 'Base URL',
+    // @deprecated
     'LANGUAGE_BASESSLURL' => 'Base SSL URL',
+    // END deprecated
     'LANGUAGE_FRONTEND_NOTRANSLATIONS_WARNING' => 'Attention: No language files were found in theme or /out dir for selected language!',
     'LANGUAGE_BACKEND_NOTRANSLATIONS_WARNING' => 'Attention: No language files were found in /admin dir for selected language!',
     'LANGUAGE_NOTRANSLATIONS_WARNING' => 'Attention: No language files were found in templates dir for selected language!',
@@ -975,7 +977,9 @@ $aLang = [
     'SHOP_CACHE_ENABLE_CACHE' => 'Are you sure you want to enable it?',
     // END deprecated
     'SHOP_MALL_SHOPURL' => 'Shop URL',
+    // @deprecated
     'SHOP_MALL_SHOPSSLSHOPURL' => 'Shop SSL URL',
+    // END deprecated
     'SHOP_MALL_NATIVEIMAGES' => 'Load /out directory from active shop',
     'SHOP_MALL_NOSTARTSITE' => 'Show main shop front page',
     'SHOP_MALL_STARTSITE' => 'Show shop selector',
@@ -1088,7 +1092,9 @@ $aLang = [
     'SHOP_CONFIG_SETORDELETECURRENCY' => 'Add or remove currencies.',
     'SHOP_CONFIG_SETORDELETELANGUAGE' => 'Add or remove languages.',
     'SHOP_CONFIG_SETORDELETELANGUAGEURL' => "Language dependent Base URL's per language (optional). Enter one URL per line. The first URL is used for the first language, the second URL for the second language and so on. An example:<br />http://www.youreshop.de/<br />http://www.youreshop.com/",
+    // @deprecated
     'SHOP_CONFIG_SETORDELETELANGUAGESSLURL' => "Language dependent Base SSL URL's per language (optional). Enter one URL per line. The first URL is used for the first language, the second URL for the second language and so on. An example:<br />https://www.yourssleshop.de/<br />https://www.yourssleshop.com/",
+    // END deprecated
     'SHOP_CONFIG_SHIPPINGCOUNTRYVAT' => 'Use shipping country for VAT calculation instead of billing country',
     'SHOP_CONFIG_STOCKWARNINGLIMIT' => 'Stock Level at which Users are informed that only a few Products remain in Stock',
     'SHOP_CONFIG_STOCKOFFDEFAULTMESSAGE' => 'Use default "out-of-stock" Message',
